@@ -1,0 +1,39 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Office temporary files
+~$*.docx
+~$*.odt
+~$*.pptx
+
+# Editor / IDE folders
+.vscode/
+.idea/
+
+# Linux swap files
+*.swp
+*.swo
+
+# Python cache (in case analysis scripts are added later)
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env
+
+# Network capture files (can be very large)
+*.pcap
+*.pcapng
+
+# Virtual machine images
+*.iso
+*.img
+*.vmdk
+*.vdi
